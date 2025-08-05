@@ -1,0 +1,109 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: papayawhip;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+.head {
+    text-align: center;
+     padding: 20px;
+     margin-top: 60px;
+}
+ h2 {
+    text-align: center;
+    font-size: 30px;
+}
+.navbar {
+    background-color: #333;
+    overflow: hidden;
+    padding: 10px 0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    text-align: center;
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    display: inline-block;
+    border-radius: 25px;
+    transition: background-color 0.3s;
+}
+.navbar a:hover {
+    background-color: #575757;
+}
+.navbar a.active {
+    background-color: #eaae9e;
+}
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding:10px;
+    gap: 30px;
+}
+.container img {
+    width: 250px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+.container .text {
+    font-size: 20px;
+    max-width: 500px;
+    line-height: 1.6;
+}
+section {
+    padding: 60px 20px;
+    font-size: 20px;
+    line-height: 1.8;
+    max-width: 1000px;
+    margin: auto;
+}
+#About img {
+    float: right;
+    margin: 20px 20px;
+    border-radius: 30px;
+    object-fit: cover;
+}
+footer {
+      text-align: center;
+      padding: 2px;
+      background: #333;
+      color: #fff;
+      margin-top: 40px;
+    }
+    .download-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+.download-btn:hover {
+    background-color: #0056b3;
+}
+button {
+    background-color: #333;
+    color: #fff;
+    padding: 12px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+button:hover {
+    background-color: #555;
+    transform: scale(1.05);
+}
+
